@@ -1,7 +1,6 @@
 @echo off
 chcp 1252
 
-
 set PGPASSWORD=P0stGres$$$
 set PSQL="C:\Program Files\PostgreSQL\15\bin\psql.exe" -h 10.20.0.3 -U postgres -d postgres
 set LOG=C:\proyectos\postgres\log.txt
